@@ -1,6 +1,6 @@
 <?php
 
-// WNE24 Dedicated Media R2 Account
+// WNE24 Dedicated Media R2 Account not required for this plugin to work. It is optional and can be used to store media files in a separate R2 account.
 /*
 define('WNE_MEDIA_R2_ACCOUNT_ID', 'MEDIA_ACCOUNT_ID');
 define('WNE_MEDIA_R2_ACCESS_KEY', 'MEDIA_ACCESS_KEY');
